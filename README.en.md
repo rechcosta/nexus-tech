@@ -11,14 +11,14 @@ Faculty at **IFRS Campus Osório** turn them into academic projects.
 
 <br />
 
-[![Flutter](https://img.shields.io/badge/Flutter-3.38+-02569B?logo=flutter&logoColor=white&style=for-the-badge)](https://flutter.dev)
-[![Dart](https://img.shields.io/badge/Dart-3.10+-0175C2?logo=dart&logoColor=white&style=for-the-badge)](https://dart.dev)
-[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black&style=for-the-badge)](https://firebase.google.com)
+<a href="https://flutter.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Flutter-3.38+-0D1117?style=for-the-badge&logo=flutter&logoColor=54C5F8&labelColor=0D1117"><img src="https://img.shields.io/badge/Flutter-3.38+-FFFFFF?style=for-the-badge&logo=flutter&logoColor=02569B&labelColor=FFFFFF" alt="Flutter"></picture></a>
+<a href="https://dart.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Dart-3.10+-0D1117?style=for-the-badge&logo=dart&logoColor=13B9FD&labelColor=0D1117"><img src="https://img.shields.io/badge/Dart-3.10+-FFFFFF?style=for-the-badge&logo=dart&logoColor=0175C2&labelColor=FFFFFF" alt="Dart"></picture></a>
+<a href="https://firebase.google.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Firebase-0D1117?style=for-the-badge&logo=firebase&logoColor=FFCA28&labelColor=0D1117"><img src="https://img.shields.io/badge/Firebase-FFFFFF?style=for-the-badge&logo=firebase&logoColor=FFA000&labelColor=FFFFFF" alt="Firebase"></picture></a>
 
-![Complete cycle](https://img.shields.io/badge/requester_↔_professor_cycle-complete-success?style=flat-square)
-![Tests](https://img.shields.io/badge/tests-92_passing-success?style=flat-square)
-![Platforms](https://img.shields.io/badge/Android_·_iOS_·_Web-supported-2D5A2D?style=flat-square)
-![Licence](https://img.shields.io/badge/licence-noncommercial-important?style=flat-square)
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/requester_↔_professor_cycle-complete-0D1117?style=for-the-badge&labelColor=0D1117"><img src="https://img.shields.io/badge/requester_↔_professor_cycle-complete-FFFFFF?style=for-the-badge&labelColor=FFFFFF" alt="Complete cycle"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/tests-92_passing-0D1117?style=for-the-badge&labelColor=0D1117"><img src="https://img.shields.io/badge/tests-92_passing-FFFFFF?style=for-the-badge&labelColor=FFFFFF" alt="Tests"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Android_·_iOS_·_Web-supported-0D1117?style=for-the-badge&labelColor=0D1117"><img src="https://img.shields.io/badge/Android_·_iOS_·_Web-supported-FFFFFF?style=for-the-badge&labelColor=FFFFFF" alt="Platforms"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/licence-noncommercial-0D1117?style=for-the-badge&labelColor=0D1117"><img src="https://img.shields.io/badge/licence-noncommercial-FFFFFF?style=for-the-badge&labelColor=FFFFFF" alt="Licence"></picture>
 
 [Português](README.md) · **English**
 
